@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Local test",
+    "host": "127.0.0.1",
+    "port": 8000
+  },
+  {
+    "name": "Example printer",
+    "host": "192.0.2.10",
+    "port": 9100
+  }
+]
